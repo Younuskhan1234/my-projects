@@ -1,6 +1,6 @@
 # Age Calculator using JavaScript
 
-# [Live Demo](https://age-calculator-sm.netlify.app/)
+# [Live Demo](https://agecalculatorbyyk.netlify.app/)
 
 ## Overview
 
